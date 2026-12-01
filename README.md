@@ -11,7 +11,7 @@
 
 ### > Muhammad Tanta Putrama · Student · Learning to Code
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=1500&color=2BD9A0&center=true&vCenter=true&width=435&lines=Always+Learning;" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=1500&color=2BD9A0&center=true&vCenter=true&width=435&lines=Just+getting+started" alt="Typing SVG" />
 
 </div>
 
