@@ -12,13 +12,3 @@
 <div align="center">
   <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExdTVvd25jYmY4dmZqZTlyZjVyaTd0ZHR5emY0Z3plM2Z5bHlpdjhiOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/cvyz3Hw4d7EIw/giphy.gif" width="250">
 </div>
-
-### GitHub Activity
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=MingKhem&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF" width="100%"/>
-
-<br/>
-
-<sub>These stats do not reflect my knowledge or expertise of all languages I know / use. Only my public repos!</sub>
-
-</div>
