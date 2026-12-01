@@ -1,14 +1,95 @@
- <div align="center">
+<div align="center">
 
-# 👋 Hi, I'm Uta!
+<pre>
+███╗   ███╗██╗███╗   ██╗ ██████╗ ██╗  ██╗██╗  ██╗███████╗███╗   ███╗
+████╗ ████║██║████╗  ██║██╔════╝ ██║ ██╔╝██║  ██║██╔════╝████╗ ████║
+██╔████╔██║██║██╔██╗ ██║██║  ███╗█████╔╝ ███████║█████╗  ██╔████╔██║
+██║╚██╔╝██║██║██║╚██╗██║██║   ██║██╔═██╗ ██╔══██║██╔══╝  ██║╚██╔╝██║
+██║ ╚═╝ ██║██║██║ ╚████║╚██████╔╝██║  ██╗██║  ██║███████╗██║ ╚═╝ ██║
+╚═╝     ╚═╝╚═╝╚═╝  ╚═══╝ ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝╚═╝     ╚═╝
+</pre>
 
-### Just someone trying to get better every day.
+### > Muhammad Tanta Putrama · Student · Learning to Code
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&pause=1500&color=2BD9A0&center=true&vCenter=true&width=435&lines=Hello+Im+Muhammad+Tanta+Putrama;Most+people+know+me+as+Uta;Just+someone+trying+to+get+better+every+day;" alt="Typing SVG" />
+
+</div>
+
+---
+
+## Tech Stack
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,cpp,py,linux,bash,git,github,vscode&perline=14" alt="Tech Stack" />
+</div>
+
+---
+
+## About Me
+
+```bash
+$ whoami
+> Uta (Muhammad Tanta Putrama) — the nickname from home
+
+$ cat interests.txt
+> Android modding & tinkering with phones
+> Linux ricing & customization
+> Building & tweaking PCs
+> Gaming
+> Watching movies
+> Working out
+> Web development (PHP & Laravel)
+
+$ cat mindset.txt
+> I like to tinker — if something exists, I want to open it up,
+  see how it works, and make it my own.
+
+$ echo $CURRENT_GOAL
+> Do what I can, as best I can · Learn something new every day
+```
+
+---
+
+## Skills
+
+<table>
+  <tr>
+    <th>🌐 Web</th>
+    <th>💻 Programming</th>
+    <th>🐧 System</th>
+  </tr>
+  <tr>
+    <td>
+      <ul>
+        <li>HTML &amp; CSS</li>
+        <li>JavaScript</li>
+        <li>PHP &amp; Laravel</li>
+      </ul>
+    </td>
+    <td>
+      <ul>
+        <li>C++</li>
+        <li>Python</li>
+      </ul>
+    </td>
+    <td>
+      <ul>
+        <li>Linux &amp; Ricing</li>
+        <li>Android Modding</li>
+        <li>PC Building &amp; Tweaking</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+<div align="center">
+
+`> Feel free to connect or collaborate`
 
 [![Facebook](https://img.shields.io/badge/Facebook-3D82ED?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/aprnico)
 [![Discord](https://img.shields.io/badge/DISCORD-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/603545436388851722)
-[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MingKhem)
 [![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tagam874@gmail.com)
 
-<div align="center">
-  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExdTVvd25jYmY4dmZqZTlyZjVyaTd0ZHR5emY0Z3plM2Z5bHlpdjhiOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/cvyz3Hw4d7EIw/giphy.gif" width="250">
 </div>
