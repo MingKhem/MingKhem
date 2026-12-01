@@ -34,10 +34,10 @@ $ whoami
 $ cat interests.txt
 > Android modding & tinkering with phones
 > Linux ricing & customization
-> Building & tweaking PCs
+> Building, repairing & tweaking PCs
+> Hardware troubleshooting (aspiring technician)
 > Gaming
 > Watching movies
-> Working out
 > Web development (PHP & Laravel)
 
 $ cat mindset.txt
